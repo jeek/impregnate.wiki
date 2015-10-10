@@ -5,7 +5,7 @@ Hide one png inside another and/or hide a file.
 
 ## How to insert image:
 
-* `-m` `--mainamage`
+* `-m` `--mainimage`
     * File name of the image you want to impregnate
 
 * `-i` `--secretimage`
